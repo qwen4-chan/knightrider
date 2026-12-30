@@ -603,7 +603,8 @@ public:
 // FUNCTION: KNIGHTRIDER 0x005192a0
 CUnkScaledValue CUnkScaled0x005192a0::Unk0x005192a0(int p_unk)
 {
-    CUnkScaledValue result = {this, Unk0x0c(p_unk) * m_scale};
+    float value = Unk0x0c(p_unk) * m_scale;
+    CUnkScaledValue result = {this, value};
     return result;
 }
 
